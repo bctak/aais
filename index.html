@@ -153,6 +153,25 @@
   </style>
   <link rel="stylesheet" href="style.css">
   <style>
+    /* These decorative markers align with the first line of a wrapped heading. */
+    :is(#vision,#areas),:is(#join,#rv-title){position:relative;text-wrap:balance}
+    :is(#vision,#areas){padding-inline-start:.83em}
+    :is(#join,#rv-title){padding-inline-start:.79em}
+    :is(#vision,#areas)::before,:is(#join,#rv-title)::before{
+      content:"";
+      position:absolute;
+      top:.57em;
+      top:.5lh;
+      background:#003876;
+      transform:translateY(-50%);
+    }
+    :is(#vision,#areas)::before{
+      left:.08em;
+      width:.34em;
+      height:.34em;
+      transform:translateY(-50%) rotate(45deg);
+    }
+    :is(#join,#rv-title)::before{left:.02em;width:.37em;height:.37em;border-radius:50%}
     .page-index .logo{gap:13px}
     .page-index .logo img{display:block;flex:none}
     .research .venues{line-height:1.55;text-wrap:balance}
@@ -175,7 +194,7 @@
       .research-area h3 small{display:block;margin-top:5px;font-size:clamp(15px,4.4vw,19px)}
     }
 
-    /* Research Vision. All geometry, type and controls are local to the homepage. */
+    /* Research Vision */
     .vision .rv-intro{
       max-width:1060px;
       margin:0;
@@ -189,37 +208,11 @@
       border-top:1px solid var(--line);
     }
     .rv-definitions{position:absolute;inline-size:0;block-size:0;overflow:hidden}
-    .rv-heading{
-      display:flex;
-      flex-wrap:wrap;
-      justify-content:space-between;
-      align-items:center;
-      gap:16px;
-    }
     .rv-heading h3{
       font:normal clamp(24px,2.18vw,30px)/1.28 var(--display);
       color:var(--navy);
       letter-spacing:-.022em;
     }
-    .rv-selector{
-      display:inline-flex;
-      border:1px solid #c6d5e7;
-      border-radius:6px;
-      padding:3px;
-      gap:2px;
-      background:#f3f7fb;
-    }
-    .rv-selector button{
-      border:0;
-      padding:8px 14px;
-      font:600 14px/1.15 Arial,sans-serif;
-      color:#3e5672;
-      background:transparent;
-      border-radius:4px;
-      cursor:pointer;
-    }
-    .rv-selector button[aria-pressed="true"]{color:white;background:#064886}
-    .rv-selector button:hover:not([aria-pressed="true"]){color:#023c78;background:#e2ecf8}
     .rv-stages{
       position:relative;
       --rv-gutter:clamp(24px,3.4vw,50px);
@@ -302,13 +295,11 @@
       .rv-era{margin:0 0 6px}
       .rv-step h4{font-size:24px;margin-bottom:8px}
       .vision .rv-copy p{max-width:none;font-size:16px}
-      .rv-heading{gap:14px}
     }
     @media (max-width:600px){
       .vision figure.rv-figure{margin-top:22px;padding-top:22px}
       .vision .rv-intro{font-size:16px}
       .rv-heading h3{font-size:25px;text-wrap:balance}
-      .rv-selector button{padding:8px 11px;font-size:13px}
       .rv-stages{display:block;margin:8px 0 24px}
       .rv-step{display:flex;flex-direction:column;align-items:stretch;text-align:center}
       .rv-step+.rv-step{margin-top:12px}
@@ -324,24 +315,18 @@
       .vision .rv-capabilities p{font-size:15px;padding-left:31px;margin-top:3px}
     }
     @media (prefers-reduced-motion:no-preference){
-      .rv-selector button{transition:background-color .22s,color .22s}
       .rv-running .rv-flow .signal{animation:rv-sweep 1s ease-in-out both}
       .rv-running .rv-step:nth-child(2) .signal{animation-delay:1s}
       .rv-running .rv-drawing-3 .feedback{animation:rv-cycle 1.45s ease-in-out 2s}
-      .rv-switch .rv-copy{animation:rv-text .24s ease-out both}
       @keyframes rv-sweep{
         0%{opacity:0;transform:translateX(0)}
         20%,80%{opacity:1}
         100%{opacity:0;transform:translateX(72px)}
       }
       @keyframes rv-cycle{0%,100%{opacity:1}48%{opacity:.28}}
-      @keyframes rv-text{from{opacity:.4;transform:translateY(3px)}to{opacity:1;transform:none}}
     }
     @media print{
       .rv-figure{break-inside:avoid}
-      .rv-selector{display:none}
-      .rv-step [data-copy="overview"][hidden]{display:block!important}
-      .rv-step [data-copy="example"]{display:none}
     }
   </style>
 </head>
@@ -393,10 +378,6 @@
     <figure class="rv-figure" aria-labelledby="rv-title">
       <figcaption class="rv-heading">
         <h3 id="rv-title">Toward Intelligent &amp; Autonomic AI Systems</h3>
-        <div class="rv-selector" role="group" aria-label="Management comparison" hidden>
-          <button type="button" aria-controls="rv-stages" data-view="overview" aria-pressed="true">Overview</button>
-          <button type="button" aria-controls="rv-stages" data-view="example" aria-pressed="false">Slowdown example</button>
-        </div>
       </figcaption>
 
       <!-- Reusable vector components. The drawings reference these shapes locally. -->
@@ -444,7 +425,7 @@
           </g>
         </defs>
       </svg>
-      <ol class="rv-stages" id="rv-stages" aria-live="polite" aria-atomic="true">
+      <ol class="rv-stages" id="rv-stages">
         <li class="rv-step">
           <div class="rv-illustration">
             <svg class="rv-drawing rv-drawing-1" viewBox="0 0 320 204" aria-hidden="true" focusable="false" stroke-linejoin="round" stroke-linecap="round" xmlns="http://www.w3.org/2000/svg">
@@ -471,8 +452,7 @@
             <span class="rv-era">Early days</span>
             <h4>Rule-based management</h4>
             <div class="rv-copy">
-              <p data-copy="overview">Operators write rules in advance. The system can respond only to conditions those rules anticipate.</p>
-              <p data-copy="example" hidden>A service slows down. A rule starts more servers when CPU use rises, but each new server inherits the same faulty configuration.</p>
+              <p>Operators write rules in advance. The system can respond only to conditions those rules anticipate.</p>
             </div>
           </div>
         </li>
@@ -501,8 +481,7 @@
             <span class="rv-era">Today</span>
             <h4>AI-assisted management</h4>
             <div class="rv-copy">
-              <p data-copy="overview">AI tools diagnose problems and recommend changes. A human operator approves and applies each change.</p>
-              <p data-copy="example" hidden>AI traces the slowdown to a recent configuration change. An operator reviews the evidence and restores the previous settings.</p>
+              <p>AI tools diagnose problems and recommend changes. A human operator approves and applies each change.</p>
             </div>
           </div>
         </li>
@@ -542,8 +521,7 @@
             <span class="rv-era">Research goal</span>
             <h4>Fully autonomic AI systems</h4>
             <div class="rv-copy">
-              <p data-copy="overview">The system observes its own behavior, decides how to respond, and acts within policies set by operators.</p>
-              <p data-copy="example" hidden>The system tests the previous settings on one server. If latency improves, it rolls back the change across the service and verifies recovery.</p>
+              <p>The system observes its own behavior, decides how to respond, and acts within policies set by operators.</p>
             </div>
           </div>
         </li>
@@ -583,26 +561,7 @@
   <script>
     // The static text, illustrations and capabilities work even without JavaScript.
     (() => {
-      const figure = document.querySelector('.rv-figure');
-      const controls = figure.querySelector('.rv-selector');
-      const buttons = controls.querySelectorAll('button');
-      const stages = figure.querySelector('.rv-stages');
-      const showView = mode => {
-        for (const button of buttons) {
-          button.setAttribute('aria-pressed', String(button.dataset.view === mode));
-        }
-        for (const text of stages.querySelectorAll('[data-copy]')) {
-          text.hidden = text.dataset.copy !== mode;
-        }
-        stages.classList.remove('rv-switch');
-        requestAnimationFrame(() => requestAnimationFrame(() => stages.classList.add('rv-switch')));
-      };
-      for (const button of buttons) {
-        button.addEventListener('click', () => {
-          if (button.getAttribute('aria-pressed') === 'false') showView(button.dataset.view);
-        });
-      }
-      controls.hidden = false;
+      const stages = document.getElementById('rv-stages');
       if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
         const observer = new IntersectionObserver(entries => {
           if (!entries[0].isIntersecting) return;
@@ -651,12 +610,13 @@
     <article class="research-area" id="reliability">
       <div class="area-symbol"><svg class="icon reliability" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="1.8" y="4" width="20.4" height="14.7" rx="2.3"/><path d="M2 12h5l2-5 4 9 2.7-6 1.7 2H22M8 22h8M12 19v3"/></svg></div>
       <div>
-        <div class="venues">ICDCS · FASE · Middleware · <span class="journal">FGCS</span></div>
+        <div class="venues">ICDCS · FASE · VLDB · Middleware · <span class="journal">FGCS</span></div>
         <h3>AI System Reliability <small>(Toward Self-healing &amp; Self-configuration)</small></h3>
         <p>When an AI agent fails to complete a task, the cause may lie in a service it called several steps earlier. We study how to trace failures across services using system logs. We introduce configuration errors in controlled experiments, learn which sequences of events point to each error, and retrieve troubleshooting advice from technical forums.</p>
         <ul class="papers" aria-label="Selected papers on AI system reliability">
           <li><a href="publication.html#falconf"><span><strong>Falconf</strong>: Configuration Error Diagnosis via Log Sequence Learning and Automated Misconfiguration Injections</span><span class="venue-year">ICDCS 2026 <svg class="icon arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></span></a></li>
           <li><a href="publication.html#forumseeker"><span><strong>ForumSeeker</strong>: Fusion Retrieval of Online Technical Forums for Effective Troubleshooting</span><span class="venue-year">FASE 2026 <svg class="icon arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></span></a></li>
+          <li><a href="publication.html#recg"><span><strong>ReCG</strong>: Bottom-Up JSON Schema Discovery Using a Repetitive Cluster-and-Generalize Framework</span><span class="venue-year">VLDB 2024 <svg class="icon arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></span></a></li>
           <li><a href="publication.html#lognroll"><span><strong>Lognroll</strong>: Discovering Accurate Log Templates by Iterative Filtering</span><span class="venue-year">Middleware 2021 <svg class="icon arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></span></a></li>
           <li><a href="publication.html#ladra"><span><strong>LADRA</strong>: Log-based Abnormal Task Detection and Root-cause Analysis in Big Data Processing with Spark</span><span class="venue-year journal">FGCS 2019 <svg class="icon arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></span></a></li>
         </ul>
