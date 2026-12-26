@@ -6,6 +6,38 @@
   <meta name="description" content="Members of the Autonomous AI Systems Lab at Yonsei University and alumni of the CLODIS Lab at Kyungpook National University.">
   <title>Member | AAIS · Yonsei University</title>
   <link rel="stylesheet" href="style.css">
+  <style>
+    /* Keep the degree groups stacked, with the same divider on all screens. */
+    .students{display:block;margin:36px 0 38px;padding:0}
+    .students section{padding:21px 0}
+    .students section+section{border-left:0;padding-left:0;border-top:1px solid var(--line)}
+    .students h2{margin-bottom:5px}
+    .previous-lab{margin:7px 0 15px}
+
+    /* Compact directory. Keep the name and degree aligned across entries. */
+    .alumni-list li{
+      display:grid;
+      grid-template-columns:100px 146px minmax(0,1fr);
+      gap:2px 12px;
+      padding:4px 0;
+      align-items:baseline;
+      line-height:1.4;
+    }
+    .alumnus{font-size:16px;text-wrap:balance}
+    .degree{white-space:normal;text-wrap:balance}
+    .outcome{line-height:1.4}
+    .outcome p+p{margin-top:1px}
+    @media(max-width:820px){
+      .alumni-list li{grid-template-columns:82px minmax(0,1fr);gap:2px 10px}
+      .outcome{grid-column:1/-1}
+    }
+    @media(max-width:600px){
+      .students{margin:28px 0}
+      .students section{padding:17px 0}
+      .alumni-list li{grid-template-columns:70px minmax(0,1fr)}
+      .alumnus{font-size:15px}
+    }
+  </style>
 </head>
 <body class="page-member" id="top">
   <a class="skip" href="#main">Skip to content</a>
