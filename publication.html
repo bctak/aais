@@ -11,20 +11,31 @@
     .year .venue, .year .pub-type { color: #000; font-weight: 700; }
     .year .venue.conference { color: #1155cc; }
     .year .venue.journal { color: #cc0000; }
-    .year .venue.special { color: #674ea7; }
+    .publication .year { padding: 15px 0; }
+    .publication .year h2 { margin-bottom: 9px; }
+    .publication .year li { padding-block: 8px; line-height: 1.5; }
+    .publication .year li:target { padding: 8px 12px; }
   </style>
 </head>
 <body class="page-publication" id="top">
   <a class="skip" href="#main">Skip to content</a>
   <header class="masthead">
     <div class="wrap topbar">
-      <a class="logo" href="index.html" aria-label="AAIS home">AAIS<span>Yonsei University</span></a>
+      <a class="logo" href="index.html" aria-label="AAIS home">AAIS<span>Autonomous AI Systems Lab</span></a>
       <nav aria-label="Main">
       <a href="index.html">Home</a>
       <a href="member.html">Member</a>
       <a href="publication.html" aria-current="page">Publication</a>
       <a href="info.html">Info</a>
       </nav>
+    </div>
+    <div class="affiliation-bar">
+      <div class="wrap"><ol class="hierarchy" aria-label="Lab affiliation">
+        <li>Yonsei University</li>
+        <li>College of Computing</li>
+        <li>School of Computing</li>
+        <li>Department of AI Systems</li>
+      </ol></div>
     </div>
   </header>
   <main id="main">
@@ -52,7 +63,7 @@
         <li><strong class="pub-type">[Intl. Conf]</strong> Jooyoung Yoon, Yusu Noh, Byungchul Tak, Young-Kyoon Suh*, &quot;A Memory-Efficient Trie Index Structure for Fast Retrieving Spatiotemporal IoT Data&quot;, The 41st ACM/SIGAPP Symposium On Applied Computing (<strong class="venue conference">SAC&#x27;26</strong>), Thessaloniki, Greece, March 23rd, 2026.</li>
         <li><strong class="pub-type">[Intl. Conf]</strong> Youyang Kim, Sahil Suneja, Yong-Hwan Jeong, Yunja Choi, Young-Woo Kwon, Byungchul Tak*, &quot;Falconf: A Web-Based Tool for Misconfiguration Diagnosis via Log Analysis&quot;, ACM SIGPLAN Conference on Systems, Programming, Languages, and Applications: Software for Humanity and the ACM SIGSOFT International Symposium on Software Testing and Analysis 2026 (<strong class="venue other">SPLASH/ISSTA&#x27;26</strong>), Tool demonstration track, Oakland, CA, USA, October 7th~9th, 2026.</li>
         <li><strong class="pub-type">[Intl. Conf]</strong> Taesung Lee, Jaehyun Ha, Byungchul Tak, Wook-Shin Han*, &quot;TurboLynx in Action: A Schemaless Graph Engine for General-Purpose Analytics&quot;, The 52nd International Conference on Very Large Databases (<strong class="venue other">VLDB&#x27;26</strong>), Demo Track, Boston, MA, USA, August 31st, 2026.</li>
-        <li id="hybrid-seccomp"><strong class="pub-type">[Intl. Conf]</strong> Jiwoo Ahn, Youyang Kim, Young-Kyoon Suh, Ashish Kundu, Byungchul Tak*, &quot;<strong>Hybrid Seccomp Profiling with LLM Assistance for Container Security</strong> &quot;, The Network and Distributed System Security Symposium (<strong class="venue other">NDSS&#x27;26</strong>), Poster, San Diego, CA, USA, Feb 23rd, 2026. <a class="ref" href="https://www.ndss-symposium.org/wp-content/uploads/ndss26-poster-42.pdf">Poster PDF</a></li>
+        <li id="hybrid-seccomp"><strong class="pub-type">[Intl. Conf]</strong> Jiwoo Ahn, Youyang Kim, Young-Kyoon Suh, Ashish Kundu, Byungchul Tak*, &quot;<strong>Hybrid Seccomp Profiling with LLM Assistance for Container Security</strong>&quot;, The Network and Distributed System Security Symposium (<strong class="venue other">NDSS&#x27;26</strong>), Poster, San Diego, CA, USA, Feb 23rd, 2026.</li>
         <li><strong class="pub-type">[SCIE]</strong> Oladayo S. Ajani, Jeonggeun Kim, Jong Taek Lee*, Byungchul Tak, &quot;A Two-Stage Evolutionary Framework with Structural–Parametric Decoupling for Sparse Large-Scale Multi-Objective Optimization&quot;, Expert Systems With Applications (<strong class="venue journal">ESWA</strong>)(ISSN:0957-4174,IF=7.5,JCR=90.1), Vol 331, Part C, Article 133267, December 15, 2026.</li>
         <li><strong class="pub-type">[SCIE]</strong> Oladayo Solomon Ajani, Rammohan Mallipeddi, Byungchul Tak*, &quot;Markov Blanket-Guided Variable Analysis and Learnable Activation-Based Objective Mapping for Large-Scale Many-Objective Optimization&quot;, Swarm and Evolutionary Computation (<strong class="venue journal">SWEVO</strong>)(ISSN:2210-6502,IF:9.6,JCR:94.2), Vol 108, Article 102523, September 11, 2026, Elsevier.</li>
         <li><strong class="pub-type">[SCIE]</strong> Soonbeom Kwon, Yusu Noh, Youngwoo Jang, Illyoung Choi, Byungchul Tak, Ingeol Chun*, and Young-Kyoon Suh*, “Scalable and Robust Resource Provisioning via Adaptive Task Scheduling for Edge Devices,” IEEE Transactions on Network and Service Management (<strong class="venue journal">TNSM</strong>)(ISSN:1932-4537,IF=5.4,JCR=83.9), May 2026 (to appear).</li>
@@ -191,7 +202,7 @@
         <li><strong class="pub-type">[Intl. Conf]</strong> Rui Zhao, Chuan Yue, Byungchul Tak, Chunqiang Tang, &quot;SafeSky: A Secure Cloud Storage Middleware for End-user Applications&quot;, 34th International Symposium on Reliable Distributed Systems (<strong class="venue conference">SRDS&#x27;15</strong>), Montreal, Quebec, Canada, Sep 28th,  2015.</li>
         <li><strong class="pub-type">[Intl. Conf]</strong> Byung Chul Tak, Chunqiang Tang, &quot;AppCloak: Rapid Migration of Legacy Applications into Cloud&quot;,  In Proceedings of the 7th IEEE International Conference on Cloud Computing (<strong class="venue conference">CLOUD’14</strong>) 2014, Anchorage, Alaska, USA, June 27, 2014</li>
         <li><strong class="pub-type">[SCI]</strong> Salman A Baset, Long Wang, Byung Chul Tak, Cuong Pham, Chunqiang Tang, &quot;Toward Achieving Operational Excellence in a Cloud&quot;, IBM Journal of Research and Development (<strong class="venue journal">IBM R&amp;D</strong>), Special Issue on Software Defined Environment, 2014</li>
-        <li><strong class="pub-type">[Intl. Conf]</strong> C. Pham, L. Wang, B. Tak, S. Baset, C. Tang, Z. Kalbarczyk, R. K. Iyer, &quot;Determining Approximate Fault Localization using Message Flow Reconstruction and Targeted Fault Injection&quot;, USENIX Annual Technical Conference (<strong class="venue special">USENIX ATC&#x27;14</strong>), Poster Session, 2014.</li>
+        <li><strong class="pub-type">[Intl. Conf]</strong> C. Pham, L. Wang, B. Tak, S. Baset, C. Tang, Z. Kalbarczyk, R. K. Iyer, &quot;Determining Approximate Fault Localization using Message Flow Reconstruction and Targeted Fault Injection&quot;, USENIX Annual Technical Conference (<strong class="venue other">USENIX ATC&#x27;14</strong>), Poster Session, 2014.</li>
         <li><strong class="pub-type">[Tech Report]</strong> Chunqiang Tang, Byung Chul Tak, Long Wang, Hai Huang, Salman Baset, &quot;On the Challenges and Solutions for Migrating Legacy Distributed Applications into Cloud&quot;, IBM Research Report RC25438, IBM, 2014</li>
         <li><strong class="pub-type">[Book]</strong> Bo Zhao, Byung Chul Tak, Guohong Cao, &quot;Mobile Web Browsing Using the Cloud&quot;, Springer Briefs in Computer Science, ISBN 978-1-4614-8102-7, Springer New York, Copyright 2014</li>
         <li><strong class="pub-type">[SCI]</strong> Byung Chul Tak, Bhuvan Urgaonkar, Anand Sivasubramaniam, &quot;Cloudy with a Chance of cost savings&quot;, IEEE Transactions on Parallel and Distributed Systems (<strong class="venue journal">TPDS</strong>), Special Issue on Cloud Computing, 2013</li>
