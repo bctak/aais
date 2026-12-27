@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Autonomic AI Systems Lab at Yonsei University. Lab director, students and alumni.">
+  <meta name="description" content="Autonomic AI Systems Lab at Yonsei University. Lab director, graduate students, undergraduate interns and alumni.">
   <title>Member | AAIS · Yonsei University</title>
   <link rel="stylesheet" href="style.css">
   <style>
@@ -31,7 +31,32 @@
     .students section{padding:21px 0}
     .students section+section{border-left:0;padding-left:0;border-top:1px solid var(--line)}
     .students h2,.alumni h2{font-size:29px}
-    .students h2{margin-bottom:5px}
+    .students h2{margin-bottom:14px}
+    .student-list{
+      --indent:1.1rem;
+      list-style:disc outside;
+      padding-inline-start:1.1em;
+      margin:0;
+      line-height:1.45;
+    }
+    .student-list li::marker{color:#072e61;font-size:.85em}
+    .student-list li+li{margin-top:14px}
+    .student-heading{
+      padding-inline-start:var(--indent);
+      text-indent:calc(-1 * var(--indent));
+      text-wrap:pretty;
+      color:var(--ink,#112e51);
+    }
+    .student-heading strong{color:var(--navy,#072e61)}
+    .student-heading [lang=ko],.student-school,.student-label{white-space:nowrap}
+    .student-details{
+      padding-inline-start:var(--indent);
+      margin-top:2px;
+      font-size:16px;
+      color:var(--muted,#40546d);
+      text-wrap:pretty;
+    }
+    .student-label{font-weight:700}
     .alumni h2{margin-bottom:14px}
     .alumni-list{list-style:disc outside;padding-inline-start:1.1em}
     .alumni-list li::marker{color:#072e61;font-size:.85em}
@@ -51,6 +76,8 @@
     @media(max-width:600px){
       .students{margin:28px 0}
       .students section{padding:17px 0}
+      .student-list{--indent:.85rem}
+      .student-details{font-size:15px}
       .students h2,.alumni h2{font-size:clamp(20px,5vw,24px)}
       .person .faculty-affiliation{font-size:clamp(14px,4.5vw,16px)}
       .alumni-list li{font-size:15px}
@@ -98,13 +125,77 @@
     <div class="students">
       <section id="phd-students">
         <h2>PhD Students</h2>
-        <!-- Replace this placeholder with the PhD student list. -->
-        <p>To be announced</p>
+        <ul class="student-list">
+          <li>
+            <div class="student-heading"><strong>Yunha Choi <span lang="ko">(최윤하)</span></strong>, Ph.D. Student, <span class="student-school">CSE@KNU</span></div>
+            <div class="student-details">
+              <div><span class="student-label">M.S.:</span> CSE@KNU, 2026.2 (Advisor: Byungchul Tak)</div>
+              <div><span class="student-label">B.S.:</span> CSE@KNU, 2024.2</div>
+              <div><span class="student-label">Research Area:</span> Cloud Security, IoT, MicroVM, Performance</div>
+            </div>
+          </li>
+          <li>
+            <div class="student-heading"><strong>Zhou Yixian <span lang="ko">(주을선)</span></strong>, M.S.-Ph.D. Integrated Program Student, <span class="student-school">CSE@KNU</span></div>
+            <div class="student-details">
+              <div><span class="student-label">B.S.:</span> CSE@Changchun University of Technology, 2017</div>
+              <div><span class="student-label">Research Area:</span> Cloud Security, IoT, MicroVM, Performance</div>
+            </div>
+          </li>
+        </ul>
       </section>
       <section id="ms-students">
         <h2>MS Students</h2>
-        <!-- Replace this placeholder with the MS student list. -->
-        <p>To be announced</p>
+        <ul class="student-list">
+          <li>
+            <div class="student-heading"><strong>Sunwoo Park <span lang="ko">(박선우)</span></strong>, M.S. Student, <span class="student-school">CSE@KNU</span></div>
+            <div class="student-details">
+              <div><span class="student-label">B.S.:</span> CSE@KNU, 2026.8</div>
+              <div><span class="student-label">Research Area:</span> MicroVM, IoT, Performance</div>
+            </div>
+          </li>
+          <li>
+            <div class="student-heading"><strong>Jiwoo Oh <span lang="ko">(오지우)</span></strong>, M.S. Student, <span class="student-school">CSE@KNU</span></div>
+            <div class="student-details">
+              <div><span class="student-label">B.S.:</span> CSE@KNU, 2027.2 (expected)</div>
+              <div><span class="student-label">Research Area:</span> MicroVM, IoT, Performance</div>
+            </div>
+          </li>
+        </ul>
+      </section>
+      <section id="undergraduate-interns">
+        <h2>Undergraduate Interns</h2>
+        <ul class="student-list">
+          <li>
+            <div class="student-heading"><strong>Hyungchul Seo <span lang="ko">(서형철)</span></strong>, B.S. Student, <span class="student-school">CSE@KNU</span></div>
+            <div class="student-details">
+              <div><span class="student-label">Research Area:</span> Cloud Security</div>
+            </div>
+          </li>
+          <li>
+            <div class="student-heading"><strong>Jaehwan Yu <span lang="ko">(유재환)</span></strong>, B.S. Student, <span class="student-school">CSE@KNU</span></div>
+            <div class="student-details">
+              <div><span class="student-label">Research Area:</span> Database Performance</div>
+            </div>
+          </li>
+          <li>
+            <div class="student-heading"><strong>Jinwoo Lee <span lang="ko">(이진우)</span></strong>, B.S. Student, <span class="student-school">CSE@KNU</span></div>
+            <div class="student-details">
+              <div><span class="student-label">Research Area:</span> Log analysis &amp; Failure diagnosis</div>
+            </div>
+          </li>
+          <li>
+            <div class="student-heading"><strong>Myungjin Kim <span lang="ko">(김명진)</span></strong>, B.S. Student, <span class="student-school">CSE@KNU</span></div>
+            <div class="student-details">
+              <div><span class="student-label">Research Area:</span> Log analysis &amp; Failure diagnosis</div>
+            </div>
+          </li>
+          <li>
+            <div class="student-heading"><strong>Gunwoo Kim <span lang="ko">(김건우)</span></strong>, B.S. Student, <span class="student-school">CSE@KNU</span></div>
+            <div class="student-details">
+              <div><span class="student-label">Research Area:</span> Log analysis &amp; Failure diagnosis</div>
+            </div>
+          </li>
+        </ul>
       </section>
     </div>
     <section class="alumni" aria-labelledby="alumni">
