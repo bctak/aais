@@ -178,6 +178,12 @@
     .page-index .logo{gap:13px}
     .page-index .logo img{display:block;flex:none}
     .research .venues{line-height:1.55;text-wrap:balance}
+    .research-area .papers a{font-size:17px}
+    .research-area .venue-year{font-size:15px}
+    @media(max-width:600px){
+      .research-area .papers a{font-size:16px}
+      .research-area .venue-year{font-size:14px}
+    }
     .research .venues .journal,.research .venue-year.journal{color:#1155cc}
     .research-area h3{display:flex;align-items:baseline;flex-wrap:wrap;gap:5px 13px}
     .research-area h3 small{
@@ -199,10 +205,10 @@
     }
 
     /* Research Vision */
+    .vision .rv-intro,.research-area > div > p{font-size:clamp(17px,1.36vw,19px)}
     .vision .rv-intro{
       max-width:1060px;
       margin:0;
-      font-size:clamp(17px,1.36vw,19px);
       line-height:1.65;
     }
     .vision figure.rv-figure{
@@ -302,7 +308,7 @@
     }
     @media (max-width:600px){
       .vision figure.rv-figure{margin-top:22px;padding-top:22px}
-      .vision .rv-intro{font-size:16px}
+      .vision .rv-intro,.research-area > div > p{font-size:16px}
       .rv-heading h3{font-size:25px;text-wrap:balance}
       .rv-stages{display:block;margin:8px 0 24px}
       .rv-step{display:flex;flex-direction:column;align-items:stretch;text-align:center}
