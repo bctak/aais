@@ -33,16 +33,17 @@
     .students h2,.alumni h2{font-size:29px}
     .students h2{margin-bottom:5px}
     .alumni h2{margin-bottom:14px}
+    .alumni-list{list-style:disc outside;padding-inline-start:1.1em}
+    .alumni-list li::marker{color:#072e61;font-size:.85em}
     .alumni-list li{
-      display:block;
+      display:list-item;
       padding:5px 0;
       color:var(--muted);
       font-size:16px;
       line-height:1.45;
     }
     .alumni-list .degree{font-size:inherit;color:var(--ink);white-space:nowrap}
-    .alumni-list .thesis{color:#445b76;font-size:inherit}
-    .alumni-list .thesis strong{margin:0;font-size:inherit;font-weight:600}
+    .alumni-list .thesis{color:#445b76;font-size:inherit;font-weight:400}
     @media(min-width:601px) and (max-width:700px){
       .person{gap:22px}
       .person .faculty-affiliation{font-size:15px}
@@ -109,22 +110,22 @@
     <section class="alumni" aria-labelledby="alumni">
       <h2 id="alumni">Alumni</h2>
       <ul class="alumni-list">
-        <li><span class="alumnus" lang="ko">최윤하</span> - <span class="degree">MS 2026</span>, PhD studies, <span class="thesis"><strong>Thesis:</strong> <span lang="ko">엣지 기반 협력 자율주행 시스템에서의 경량 가상머신 네트워크 성능 분석</span></span></li>
-        <li><span class="alumnus" lang="ko">민시온</span> - <span class="degree">MS 2026</span>, Initial employment: Korea Development Bank, July 2026, <span class="thesis"><strong>Thesis:</strong> <span lang="ko">크래시 마커 기반 로그 슬라이싱과 RAG 기반 코드 검색을 이용한 운영 로그 기반 분산 시스템 버그 위치 추론 기법</span></span></li>
-        <li><span class="alumnus" lang="ko">고은우</span> - <span class="degree">MS 2026</span>, <span class="thesis"><strong>Thesis:</strong> <span lang="ko">로그 유형 식별의 시스템 이상징후 탐지에 미치는 영향 분석</span></span></li>
-        <li><span class="alumnus" lang="ko">송민엽</span> - <span class="degree">MS 2026</span>, <span class="thesis"><strong>Thesis:</strong> <span lang="ko">NNER(중첩 개체 인식) 기법을 적용하는 효과적인 로그 템플릿 추출 기법</span></span></li>
-        <li><span class="alumnus" lang="ko">이용원</span> - <span class="degree">MS 2025</span>, <span class="thesis"><strong>Thesis:</strong> <span lang="ko">보안 컨테이너 메커니즘 관측을 위한 유효한 시스템콜 인자 추출기법</span></span></li>
-        <li><span class="alumnus" lang="ko">신현석</span> - <span class="degree">MS 2025</span>, <span class="thesis"><strong>Thesis:</strong> <span lang="ko">시스템콜 시퀀스 기반 컨테이너 공격 탐지</span></span></li>
-        <li><span class="alumnus" lang="ko">조민정</span> - <span class="degree">MS 2025</span>, <span class="thesis"><strong>Thesis:</strong> <span lang="ko">eBPF와 머신러닝을 활용한 Heap spray 및 Race condition 탐지</span></span></li>
-        <li><span class="alumnus" lang="ko">유호상</span> - <span class="degree">MS 2025</span>, <span class="thesis"><strong>Thesis:</strong> <span lang="ko">LLM 기반의 시스템 콜 간의 의존성 발견 기법</span></span></li>
-        <li><span class="alumnus" lang="en">Fatima Abdullah</span> - <span class="degree">PhD 2024</span>, Assistant Professor at NUST (National University of Sciences and Technology), Islamabad, Pakistan, <span class="thesis"><strong>Thesis:</strong> <span lang="en">IoT Request Latency Improvement by Resource-Aware Task Placement and Computation Reduction with Sampling in the Fog</span></span></li>
-        <li><span class="alumnus" lang="ko">김유양</span> - <span class="degree">MS 2023</span>, PhD studies at Purdue University, <span class="thesis"><strong>Thesis:</strong> <span lang="en">Accurate Troubleshooting Recommendations Using Online Forum and Language Models</span></span></li>
-        <li><span class="alumnus" lang="ko">권은구</span> - <span class="degree">BS 2023</span>, Initial employment: Kakao, March 2024</li>
-        <li><span class="alumnus" lang="ko">송소민</span> - <span class="degree">MS 2022</span>, Initial employment: Hyundai Motor Company, November 2023, <span class="thesis"><strong>Thesis:</strong> <span lang="ko">컨테이너 환경에서 호스트 커널 취약점 공격 방어를 위한 시스템콜 필터링 기법 연구</span></span></li>
-        <li><span class="alumnus" lang="ko">이재륜</span> - <span class="degree">MS 2022</span>, Initial employment: KakaoBank, January 2023, <span class="thesis"><strong>Thesis:</strong> <span lang="ko">OS 계층정보 기반의 NoSQL 데이터베이스 컴퓨팅 자원 측량 및 분할 기법</span></span></li>
-        <li><span class="alumnus" lang="ko">장선우</span> - <span class="degree">MS 2022</span>, Initial employment: AWS (Amazon Korea), June 2022, <span class="thesis"><strong>Thesis:</strong> <span lang="ko">보안 컨테이너들에서의 시스템 콜 변환 매핑 추출 및 보안성 정량화 기법</span></span></li>
-        <li><span class="alumnus" lang="ko">채윤창</span> - <span class="degree">MS 2022</span>, Initial employment: Samsung Electronics, July 2022, <span class="thesis"><strong>Thesis:</strong> <span lang="ko">시스템 콜 시퀀스의 상관관계 분석에 기반한 패턴 추출 방법</span></span></li>
-        <li><span class="alumnus" lang="ko">서창호</span> - <span class="degree">MS 2022</span>, Initial employment: Kakao, March 2022, <span class="thesis"><strong>Thesis:</strong> <span lang="ko">시스템 콜 수준 모니터링을 통한 NoSQL 데이터베이스 내부 동작 분석 기법</span></span></li>
+        <li><span class="alumnus" lang="ko">최윤하</span> - <span class="degree">MS 2026</span>, PhD studies, <span class="thesis">Thesis: <span lang="en">Network Performance Analysis of Lightweight Virtual Machines in Edge-Based Cooperative Autonomous Driving Systems</span> (<span lang="ko">엣지 기반 협력 자율주행 시스템에서의 경량 가상머신 네트워크 성능 분석</span>)</span></li>
+        <li><span class="alumnus" lang="ko">민시온</span> - <span class="degree">MS 2026</span>, First employment: Korea Development Bank, July 2026, <span class="thesis">Thesis: <span lang="en">Localizing Bugs in Distributed Systems from Operational Logs Using Crash Marker–Based Log Slicing and RAG-Based Code Retrieval</span> (<span lang="ko">크래시 마커 기반 로그 슬라이싱과 RAG 기반 코드 검색을 이용한 운영 로그 기반 분산 시스템 버그 위치 추론 기법</span>)</span></li>
+        <li><span class="alumnus" lang="ko">고은우</span> - <span class="degree">MS 2026</span>, <span class="thesis">Thesis: <span lang="en">Analyzing the Impact of Log Type Identification on System Anomaly Detection</span> (<span lang="ko">로그 유형 식별의 시스템 이상징후 탐지에 미치는 영향 분석</span>)</span></li>
+        <li><span class="alumnus" lang="ko">송민엽</span> - <span class="degree">MS 2026</span>, <span class="thesis">Thesis: <span lang="en">Effective Log Template Extraction Using Nested Named Entity Recognition</span> (<span lang="ko">NNER(중첩 개체 인식) 기법을 적용하는 효과적인 로그 템플릿 추출 기법</span>)</span></li>
+        <li><span class="alumnus" lang="ko">이용원</span> - <span class="degree">MS 2025</span>, <span class="thesis">Thesis: <span lang="en">Extracting Valid System Call Arguments to Observe Secure Container Mechanisms</span> (<span lang="ko">보안 컨테이너 메커니즘 관측을 위한 유효한 시스템콜 인자 추출기법</span>)</span></li>
+        <li><span class="alumnus" lang="ko">신현석</span> - <span class="degree">MS 2025</span>, <span class="thesis">Thesis: <span lang="en">Detecting Container Attacks Using System Call Sequences</span> (<span lang="ko">시스템콜 시퀀스 기반 컨테이너 공격 탐지</span>)</span></li>
+        <li><span class="alumnus" lang="ko">조민정</span> - <span class="degree">MS 2025</span>, <span class="thesis">Thesis: <span lang="en">Detecting Heap Spraying and Race Conditions Using eBPF and Machine Learning</span> (<span lang="ko">eBPF와 머신러닝을 활용한 Heap spray 및 Race condition 탐지</span>)</span></li>
+        <li><span class="alumnus" lang="ko">유호상</span> - <span class="degree">MS 2025</span>, <span class="thesis">Thesis: <span lang="en">Discovering Dependencies Between System Calls Using Large Language Models</span> (<span lang="ko">LLM 기반의 시스템 콜 간의 의존성 발견 기법</span>)</span></li>
+        <li><span class="alumnus" lang="en">Fatima Abdullah</span> - <span class="degree">PhD 2024</span>, Assistant Professor at NUST (National University of Sciences and Technology), Islamabad, Pakistan, <span class="thesis">Dissertation: <span lang="en">IoT Request Latency Improvement by Resource-Aware Task Placement and Computation Reduction with Sampling in the Fog</span></span></li>
+        <li><span class="alumnus" lang="ko">김유양</span> - <span class="degree">MS 2023</span>, PhD studies at Purdue University, <span class="thesis">Thesis: <span lang="en">Accurate Troubleshooting Recommendations Using Online Forum and Language Models</span></span></li>
+        <li><span class="alumnus" lang="ko">권은구</span> - <span class="degree">BS 2023</span>, First employment: Kakao, March 2024</li>
+        <li><span class="alumnus" lang="ko">송소민</span> - <span class="degree">MS 2022</span>, First employment: Hyundai Motor Company, November 2023, <span class="thesis">Thesis: <span lang="en">System Call Filtering to Defend Against Exploitation of Host Kernel Vulnerabilities in Container Environments</span> (<span lang="ko">컨테이너 환경에서 호스트 커널 취약점 공격 방어를 위한 시스템콜 필터링 기법 연구</span>)</span></li>
+        <li><span class="alumnus" lang="ko">이재륜</span> - <span class="degree">MS 2022</span>, First employment: KakaoBank, January 2023, <span class="thesis">Thesis: <span lang="en">Measuring and Partitioning Computing Resources for NoSQL Databases Using OS-Level Information</span> (<span lang="ko">OS 계층정보 기반의 NoSQL 데이터베이스 컴퓨팅 자원 측량 및 분할 기법</span>)</span></li>
+        <li><span class="alumnus" lang="ko">장선우</span> - <span class="degree">MS 2022</span>, First employment: AWS (Amazon Korea), June 2022, <span class="thesis">Thesis: <span lang="en">Extracting System Call Translation Mappings and Quantifying Security in Secure Containers</span> (<span lang="ko">보안 컨테이너들에서의 시스템 콜 변환 매핑 추출 및 보안성 정량화 기법</span>)</span></li>
+        <li><span class="alumnus" lang="ko">채윤창</span> - <span class="degree">MS 2022</span>, First employment: Samsung Electronics, July 2022, <span class="thesis">Thesis: <span lang="en">Extracting Patterns Through Correlation Analysis of System Call Sequences</span> (<span lang="ko">시스템 콜 시퀀스의 상관관계 분석에 기반한 패턴 추출 방법</span>)</span></li>
+        <li><span class="alumnus" lang="ko">서창호</span> - <span class="degree">MS 2022</span>, First employment: Kakao, March 2022, <span class="thesis">Thesis: <span lang="en">Analyzing the Internal Behavior of NoSQL Databases by Monitoring System Calls</span> (<span lang="ko">시스템 콜 수준 모니터링을 통한 NoSQL 데이터베이스 내부 동작 분석 기법</span>)</span></li>
         <li><span class="alumnus" lang="ko">윤신웅</span> - <span class="degree">BS Intern 2019</span>, SHINSEGAE I&amp;C</li>
         <li><span class="alumnus" lang="ko">김혜경</span> - <span class="degree">BS Intern 2018</span>, Financial Security Institute</li>
         <li><span class="alumnus" lang="ko">한웅제</span> - <span class="degree">BS Intern 2018</span>, Samsung Electronics</li>
