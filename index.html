@@ -15,15 +15,16 @@
         --muted:#40546d;
         --line:#d4deea;
         --paper:#f1f6fc;
-        --display:Arial,"Noto Sans KR","Malgun Gothic",sans-serif;
+        --sans:Calibri,"Segoe UI",Carlito,Arial,"Noto Sans KR","Malgun Gothic",sans-serif;
+        --mono:"Roboto Mono",Consolas,"Liberation Mono",monospace;
       }
       *{box-sizing:border-box}
       html{scroll-padding-top:20px;-webkit-text-size-adjust:100%}
-      body{margin:0;min-height:100vh;display:flex;flex-direction:column;color:var(--ink);font:17px/1.65 Arial,"Noto Sans KR","Malgun Gothic",sans-serif;overflow-wrap:break-word}
+      body{margin:0;min-height:100vh;display:flex;flex-direction:column;color:var(--ink);font:17px/1.65 var(--sans);overflow-wrap:break-word}
       main{flex:1}
       .wrap{width:min(1120px,88%);margin-inline:auto}
       h1,h2,h3,p,ul,dl,dd{margin:0}
-      h1,h2,h3{font:400 48px/1.14 var(--display);letter-spacing:-.024em}
+      h1,h2,h3{font:700 48px/1.14 var(--sans);letter-spacing:-.018em}
       h2{font-size:37px}
       h3{font-size:30px}
       a{color:var(--blue);text-decoration-thickness:1px;text-underline-offset:.21em}
@@ -40,15 +41,15 @@
       .topbar,.footer-inner,.section-head,.invitation{display:flex;justify-content:space-between;align-items:center}
       .topbar{min-height:84px;gap:20px}
       .topbar a,.footer-inner a,.more,.papers a,.email{text-decoration:none}
-      .logo{color:var(--navy);display:flex;align-items:center;font:700 36px/1 var(--display);letter-spacing:-1.2px}
+      .logo{color:var(--navy);display:flex;align-items:center;font:700 36px/1 var(--sans);letter-spacing:-.025em}
       .topbar nav{display:flex;gap:38px;align-items:center}
       .topbar nav a{font-size:16px;color:var(--navy);font-weight:600;padding:12px 0 10px;border-bottom:2px solid transparent}
       .topbar nav a:hover,.topbar nav a[aria-current]{color:var(--blue);border-color:#1366c5}
       .hero{background:linear-gradient(112deg,#03224f 0%,#003876 43%,#085baa 78%,#116bc0 100%);color:white}
       .hero{padding:60px 0 65px}
-      .hero h1{font-size:clamp(43px,5.6vw,80px);line-height:1.08;letter-spacing:-.035em;margin-top:24px}
+      .hero h1{font-size:clamp(43px,5.6vw,80px);line-height:1.08;letter-spacing:-.025em;margin-top:24px}
       .hero h1 span{white-space:nowrap}
-      .hierarchy{display:flex;align-items:center;flex-wrap:wrap;gap:.5em 0;padding:0;margin:0;list-style:none;color:#fff;font:bold 12px/1.5 Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase}
+      .hierarchy{display:flex;align-items:center;flex-wrap:wrap;gap:.5em 0;padding:0;margin:0;list-style:none;color:#fff;font:bold 12px/1.5 var(--sans);letter-spacing:.12em;text-transform:uppercase}
       .hierarchy li{white-space:nowrap;display:flex;align-items:center}
       .hierarchy li:not(:last-child)::after{content:"";width:.47em;height:.47em;border-top:1.5px solid #9dceff;border-right:1.5px solid #9dceff;transform:rotate(45deg);margin:0 1.5em 0 1.25em}
       .recruit{background:var(--paper);border-bottom:1px solid #dfe9f5}
@@ -67,7 +68,7 @@
       .research-area{padding:40px 0 44px;border-top:1px solid #aebfd4;display:grid;grid-template-columns:68px minmax(0,1fr);gap:16px}
       .area-symbol{color:#0a5199}
       .area-symbol svg{width:46px;height:46px;stroke-width:1.32}
-      .venues{font-weight:600;letter-spacing:.065em;color:var(--blue);font-size:13px;line-height:1.4}
+      .venues{letter-spacing:.018em;color:var(--blue);font-size:13px;line-height:1.4}
       .research-area h3{margin:9px 0 12px;font-size:32px}
       .research-area p{max-width:985px;line-height:1.68}
       .papers{list-style:none;padding:0;margin:20px 0 0}
@@ -76,12 +77,13 @@
       .papers a::before{content:"";position:absolute;left:0;top:1.44em;width:5px;height:5px;border-radius:50%;background:#5581b4}
       .papers strong{color:var(--navy)}
       .papers a:hover span:first-child{color:var(--blue);text-decoration:underline}
-      .venue-year{font-size:14px;white-space:nowrap;color:var(--blue);font-weight:600}
-      .venues,.venue-year{color:#1155cc;font-weight:700}
+      .venue-year{font-size:14px;white-space:nowrap}
+      .venues,.venue-year{color:#1155cc;font-family:var(--mono);font-weight:700}
+      .venue-year time{font-weight:400}
       .venue-year svg{margin-left:6px;vertical-align:-.22em}
       footer{border-top:1px solid var(--line)}
       .footer-inner{min-height:90px;gap:12px;flex-wrap:wrap;font-size:15px}
-      .footer-inner a:first-child{color:var(--navy);font:normal 19px var(--display)}
+      .footer-inner a:first-child{color:var(--navy);font:normal 19px var(--sans)}
       @media(max-width:1020px){
         .hierarchy{font-size:11px;letter-spacing:.065em}
         .hierarchy li:not(:last-child)::after{margin:0 1em 0 .8em}
@@ -179,6 +181,7 @@
     .research .venues .journal,.research .venue-year.journal{color:#1155cc}
     .research-area h3{display:flex;align-items:baseline;flex-wrap:wrap;gap:5px 13px}
     .research-area h3 small{
+      font-weight:400;
       font-size:.65em;
       color:#415f80;
       letter-spacing:-.012em;
@@ -210,7 +213,7 @@
     }
     .rv-definitions{position:absolute;inline-size:0;block-size:0;overflow:hidden}
     .rv-heading h3{
-      font:normal clamp(24px,2.18vw,30px)/1.28 var(--display);
+      font:700 clamp(24px,2.18vw,30px)/1.28 var(--sans);
       color:var(--navy);
       letter-spacing:-.022em;
     }
@@ -237,12 +240,12 @@
     .rv-era{
       display:block;
       margin:12px 0 7px;
-      font:700 12px/1.45 Arial,sans-serif;
+      font:700 12px/1.45 var(--sans);
       color:var(--blue);
       text-transform:uppercase;letter-spacing:.15em;
     }
     .rv-step h4{
-      font:normal clamp(21px,1.9vw,26px)/1.2 var(--display);
+      font:700 clamp(21px,1.9vw,26px)/1.2 var(--sans);
       letter-spacing:-.023em;
       color:var(--navy);
       margin:0 0 10px;
@@ -585,11 +588,11 @@
         <h3>AI System Performance <small>(Toward Self-optimization)</small></h3>
         <p>A single request to an AI agent can generate many overlapping database queries. We study when a database can share work across queries, which queries to batch together, and which data to keep in the cache. We also measure how containers and microVMs affect file and network performance on edge devices.</p>
         <ul class="papers" aria-label="Selected papers on AI system performance">
-          <li><a href="publication.html#cache-replacement"><span>Cache Replacement in Direct-Access Cloud OLAP—An Experimental Comparison and Practical Guidance</span><span class="venue-year">SIGMOD 2027 <svg class="icon arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></span></a></li>
-          <li><a href="publication.html#turbolynx"><span><strong>TurboLynx</strong>: Schemaless Graph Engine Strikes Back for General-Purpose Analytics</span><span class="venue-year">VLDB 2026 <svg class="icon arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></span></a></li>
-          <li><a href="publication.html#batcher"><span><strong>Batcher</strong>: Learning to Construct Cost-Efficient Batches of Small Queries in Big Data Processing Platforms</span><span class="venue-year">ICDE 2026 <svg class="icon arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></span></a></li>
-          <li><a href="publication.html#microvm-io"><span>Performance analysis of microVMs and containers for edge computing: A focus on file and network I/O</span><span class="venue-year journal">FGCS 2026 <svg class="icon arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></span></a></li>
-          <li><a href="publication.html#qaad"><span><strong>QaaD</strong> (Query-as-a-Data): Scalable Execution of Massive Number of Small Queries in Spark</span><span class="venue-year">SIGMOD 2023 <svg class="icon arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></span></a></li>
+          <li><a href="publication.html#cache-replacement"><span>Cache Replacement in Direct-Access Cloud OLAP—An Experimental Comparison and Practical Guidance</span><span class="venue-year">SIGMOD <time>2027</time> <svg class="icon arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></span></a></li>
+          <li><a href="publication.html#turbolynx"><span><strong>TurboLynx</strong>: Schemaless Graph Engine Strikes Back for General-Purpose Analytics</span><span class="venue-year">VLDB <time>2026</time> <svg class="icon arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></span></a></li>
+          <li><a href="publication.html#batcher"><span><strong>Batcher</strong>: Learning to Construct Cost-Efficient Batches of Small Queries in Big Data Processing Platforms</span><span class="venue-year">ICDE <time>2026</time> <svg class="icon arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></span></a></li>
+          <li><a href="publication.html#microvm-io"><span>Performance analysis of microVMs and containers for edge computing: A focus on file and network I/O</span><span class="venue-year journal">FGCS <time>2026</time> <svg class="icon arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></span></a></li>
+          <li><a href="publication.html#qaad"><span><strong>QaaD</strong> (Query-as-a-Data): Scalable Execution of Massive Number of Small Queries in Spark</span><span class="venue-year">SIGMOD <time>2023</time> <svg class="icon arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></span></a></li>
         </ul>
       </div>
     </article>
@@ -600,11 +603,11 @@
         <h3>AI System Security <small>(Toward Self-protection)</small></h3>
         <p>How much access does an AI agent need to run unfamiliar code? We combine static analysis with tests generated by language models to identify the system calls a container needs and restrict the rest. We also develop AI agents that explore web applications to test workflows that conventional crawlers often miss.</p>
         <ul class="papers" aria-label="Selected papers on AI system security">
-          <li><a href="publication.html#crawleragent"><span><strong>CrawlerAgent</strong>: Semantic-Aware State-Space Exploration for Security-Oriented Web Crawling</span><span class="venue-year">USENIX Security 2027 <svg class="icon arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></span></a></li>
-          <li><a href="publication.html#hybrid-seccomp"><span>Hybrid Seccomp Profiling with LLM Assistance for Container Security</span><span class="venue-year">NDSS 2026 <svg class="icon arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></span></a></li>
-          <li><a href="publication.html#sequence-filtering"><span>On the Value of Sequence-based System Call Filtering for Container Security</span><span class="venue-year">IEEE CLOUD 2023 <svg class="icon arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></span></a></li>
-          <li><a href="publication.html#secquant"><span><strong>SecQuant</strong>: Quantifying Container System Call Exposure</span><span class="venue-year">ESORICS 2022 <svg class="icon arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></span></a></li>
-          <li><a href="publication.html#container-security-atc17"><span>Understanding Security Implications of Using Containers in the Cloud</span><span class="venue-year">USENIX ATC 2017 <svg class="icon arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></span></a></li>
+          <li><a href="publication.html#crawleragent"><span><strong>CrawlerAgent</strong>: Semantic-Aware State-Space Exploration for Security-Oriented Web Crawling</span><span class="venue-year">USENIX Security <time>2027</time> <svg class="icon arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></span></a></li>
+          <li><a href="publication.html#hybrid-seccomp"><span>Hybrid Seccomp Profiling with LLM Assistance for Container Security</span><span class="venue-year">NDSS <time>2026</time> <svg class="icon arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></span></a></li>
+          <li><a href="publication.html#sequence-filtering"><span>On the Value of Sequence-based System Call Filtering for Container Security</span><span class="venue-year">IEEE CLOUD <time>2023</time> <svg class="icon arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></span></a></li>
+          <li><a href="publication.html#secquant"><span><strong>SecQuant</strong>: Quantifying Container System Call Exposure</span><span class="venue-year">ESORICS <time>2022</time> <svg class="icon arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></span></a></li>
+          <li><a href="publication.html#container-security-atc17"><span>Understanding Security Implications of Using Containers in the Cloud</span><span class="venue-year">USENIX ATC <time>2017</time> <svg class="icon arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></span></a></li>
         </ul>
       </div>
     </article>
@@ -615,11 +618,11 @@
         <h3>AI System Reliability <small>(Toward Self-healing &amp; Self-configuration)</small></h3>
         <p>When an AI agent fails to complete a task, the cause may lie in a service it called several steps earlier. We study how to trace failures across services using system logs. We introduce configuration errors in controlled experiments, learn which sequences of events point to each error, and retrieve troubleshooting advice from technical forums.</p>
         <ul class="papers" aria-label="Selected papers on AI system reliability">
-          <li><a href="publication.html#falconf"><span><strong>Falconf</strong>: Configuration Error Diagnosis via Log Sequence Learning and Automated Misconfiguration Injections</span><span class="venue-year">ICDCS 2026 <svg class="icon arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></span></a></li>
-          <li><a href="publication.html#forumseeker"><span><strong>ForumSeeker</strong>: Fusion Retrieval of Online Technical Forums for Effective Troubleshooting</span><span class="venue-year">FASE 2026 <svg class="icon arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></span></a></li>
-          <li><a href="publication.html#recg"><span><strong>ReCG</strong>: Bottom-Up JSON Schema Discovery Using a Repetitive Cluster-and-Generalize Framework</span><span class="venue-year">VLDB 2024 <svg class="icon arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></span></a></li>
-          <li><a href="publication.html#lognroll"><span><strong>Lognroll</strong>: Discovering Accurate Log Templates by Iterative Filtering</span><span class="venue-year">Middleware 2021 <svg class="icon arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></span></a></li>
-          <li><a href="publication.html#ladra"><span><strong>LADRA</strong>: Log-based Abnormal Task Detection and Root-cause Analysis in Big Data Processing with Spark</span><span class="venue-year journal">FGCS 2019 <svg class="icon arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></span></a></li>
+          <li><a href="publication.html#falconf"><span><strong>Falconf</strong>: Configuration Error Diagnosis via Log Sequence Learning and Automated Misconfiguration Injections</span><span class="venue-year">ICDCS <time>2026</time> <svg class="icon arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></span></a></li>
+          <li><a href="publication.html#forumseeker"><span><strong>ForumSeeker</strong>: Fusion Retrieval of Online Technical Forums for Effective Troubleshooting</span><span class="venue-year">FASE <time>2026</time> <svg class="icon arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></span></a></li>
+          <li><a href="publication.html#recg"><span><strong>ReCG</strong>: Bottom-Up JSON Schema Discovery Using a Repetitive Cluster-and-Generalize Framework</span><span class="venue-year">VLDB <time>2024</time> <svg class="icon arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></span></a></li>
+          <li><a href="publication.html#lognroll"><span><strong>Lognroll</strong>: Discovering Accurate Log Templates by Iterative Filtering</span><span class="venue-year">Middleware <time>2021</time> <svg class="icon arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></span></a></li>
+          <li><a href="publication.html#ladra"><span><strong>LADRA</strong>: Log-based Abnormal Task Detection and Root-cause Analysis in Big Data Processing with Spark</span><span class="venue-year journal">FGCS <time>2019</time> <svg class="icon arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></span></a></li>
         </ul>
       </div>
     </article>
