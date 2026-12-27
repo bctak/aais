@@ -5,7 +5,7 @@
   --muted:#40546d;
   --line:#d4deea;
   --paper:#f1f6fc;
-  --display:Georgia,"Times New Roman",serif;
+  --display:Arial,"Noto Sans KR","Malgun Gothic",sans-serif;
 }
 *{box-sizing:border-box}
 html{scroll-padding-top:20px;-webkit-text-size-adjust:100%}
@@ -47,7 +47,7 @@ p,address{color:var(--muted)}
 .affiliation-bar .hierarchy{font-size:11px}
 .recruit{background:var(--paper);border-bottom:1px solid #dfe9f5}
 .invitation{padding:34px 0 36px;gap:clamp(36px,6vw,80px)}
-.invitation h2{font-size:29px;color:var(--navy);margin-bottom:11px}
+.invitation h2{font-size:25px;font-weight:700;color:var(--navy);margin-bottom:11px}
 .invitation p{font-size:16.5px;line-height:1.62;max-width:785px}
 .contact{display:grid;gap:2px;padding:10px 0 10px 32px;border-left:1px solid #b7cadf;white-space:nowrap}
 .contact-name{color:var(--navy);font-size:17px;font-weight:600}
@@ -169,7 +169,7 @@ input[type=search]{color:var(--ink);padding:13px 16px;font:inherit;border:1px so
   .hero h1{font-size:clamp(36px,11.6vw,55px)}
   .hierarchy,.affiliation-bar .hierarchy{font-size:clamp(10px,3vw,12px)}
   .invitation{padding:26px 0 28px}
-  .invitation h2{font-size:25px}
+  .invitation h2{font-size:21px}
   .invitation p{font-size:16px}
   .contact{gap:11px 16px}
   .contact{display:grid;gap:0;margin-top:15px}
